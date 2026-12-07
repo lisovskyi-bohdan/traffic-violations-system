@@ -1,0 +1,4 @@
+// app.rc - resources: application icon
+#include "resource.h"
+
+IDI_APP ICON "app.ico"

@@ -1,0 +1,28 @@
+# Visual Studio
+.vs/
+x64/
+x86/
+Debug/
+Release/
+[Bb]in/
+[Oo]bj/
+ipch/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.aps
+*.ilk
+*.pdb
+*.idb
+*.obj
+*.tlog
+*.log
+
+# Linux / IDE
+*.o
+*.out
+.vscode/
+.idea/

@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Інтерфейс">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Дані">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Main.cpp">
+      <Filter>Інтерфейс</Filter>
+    </ClCompile>
+    <ClCompile Include="Database.cpp">
+      <Filter>Дані</Filter>
+    </ClCompile>
+    <ClCompile Include="Registry.cpp">
+      <Filter>Дані</Filter>
+    </ClCompile>
+    <ClCompile Include="Models.cpp">
+      <Filter>Дані</Filter>
+    </ClCompile>
+    <ClCompile Include="Validator.cpp">
+      <Filter>Дані</Filter>
+    </ClCompile>
+    <ClCompile Include="ReportWriter.cpp">
+      <Filter>Дані</Filter>
+    </ClCompile>
+    <ClCompile Include="XlsxWriter.cpp">
+      <Filter>Дані</Filter>
+    </ClCompile>
+    <ClCompile Include="Ui.cpp">
+      <Filter>Інтерфейс</Filter>
+    </ClCompile>
+    <ClCompile Include="Theme.cpp">
+      <Filter>Інтерфейс</Filter>
+    </ClCompile>
+    <ClCompile Include="Page.cpp">
+      <Filter>Інтерфейс</Filter>
+    </ClCompile>
+    <ClCompile Include="ViolationsPage.cpp">
+      <Filter>Інтерфейс</Filter>
+    </ClCompile>
+    <ClCompile Include="DriversPage.cpp">
+      <Filter>Інтерфейс</Filter>
+    </ClCompile>
+    <ClCompile Include="VehiclesPage.cpp">
+      <Filter>Інтерфейс</Filter>
+    </ClCompile>
+    <ClCompile Include="TypesPage.cpp">
+      <Filter>Інтерфейс</Filter>
+    </ClCompile>
+    <ClCompile Include="InspectorsPage.cpp">
+      <Filter>Інтерфейс</Filter>
+    </ClCompile>
+    <ClCompile Include="StatsPage.cpp">
+      <Filter>Інтерфейс</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Database.h">
+      <Filter>Дані</Filter>
+    </ClInclude>
+    <ClInclude Include="Registry.h">
+      <Filter>Дані</Filter>
+    </ClInclude>
+    <ClInclude Include="Models.h">
+      <Filter>Дані</Filter>
+    </ClInclude>
+    <ClInclude Include="Validator.h">
+      <Filter>Дані</Filter>
+    </ClInclude>
+    <ClInclude Include="ReportWriter.h">
+      <Filter>Дані</Filter>
+    </ClInclude>
+    <ClInclude Include="XlsxWriter.h">
+      <Filter>Дані</Filter>
+    </ClInclude>
+    <ClInclude Include="Ui.h">
+      <Filter>Інтерфейс</Filter>
+    </ClInclude>
+    <ClInclude Include="Theme.h">
+      <Filter>Інтерфейс</Filter>
+    </ClInclude>
+    <ClInclude Include="Page.h">
+      <Filter>Інтерфейс</Filter>
+    </ClInclude>
+    <ClInclude Include="Pages.h">
+      <Filter>Інтерфейс</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Інтерфейс</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Ресурси">
+      <UniqueIdentifier>{6c1e9a52-3b7d-4f0a-9d21-8e5b4c7a1f30}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="app.rc">
+      <Filter>Ресурси</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="app.ico">
+      <Filter>Ресурси</Filter>
+    </Image>
+  </ItemGroup>
+</Project>
